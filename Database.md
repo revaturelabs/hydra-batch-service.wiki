@@ -9,3 +9,7 @@ At the moment, the initialization statements only initialize data in the table f
 - curriculum
 - focus
 - batchStatus
+
+To view the H2 database, include the spring dev-tools dependency into the pom.xml. Run the service and in a browser use the URL localhost:8902/h2-console. Note this URL is subject to change if the service is being run on a remote machine and if the port for the service is changed. Once this address is successfully reached, simply ensure all the login information matches what is written in the application.properties file stored with the configuration service is correct, this includes the JDBC URL, username and password. This is sensitive information which is why it is not written here
+
+
