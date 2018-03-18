@@ -1,1 +1,1 @@
-Welcome to the hydra-batch-service wiki!
+## Batch Service Documentation
