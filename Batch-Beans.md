@@ -11,7 +11,7 @@ _String resourceId;_
 
 _String trainingName;_ (Caliber)
 _String name;_ (Minerva)
-- The trainingName and name fields are two fields that were not properly consolidated from Minerva and Caliber Batch Services. Currently both inherit there value from conversion of the SimpleBatch's training_name field. It is not 
+- The "trainingName" and "name" fields are two fields that were not properly consolidated from Minerva and Caliber Batch Services. Currently both inherit there value from conversion of the SimpleBatch's training_name field. It is not 
 verified that these two fields are treated the same by Janus atm and should be more further confirmed before merging. 
 
 	private Trainer trainer;
