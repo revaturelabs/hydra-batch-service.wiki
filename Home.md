@@ -1,1 +1,3 @@
 ## Batch Service Documentation
+
+The Batch Service as it currently stands is a consolidation between Minerva's(previously Assignforce) Batch and Caliber's Batch Repository Services. Currently the Batch service is responsible for managing information unique to a batch object as well as holding references to other objects tied to the batch such as a Trainer, Trainee, Address, etc. When the Batch service is called upon to return a Batch object, Batch will use RabbitMQ to all associated microservices to resolve the references into objects
