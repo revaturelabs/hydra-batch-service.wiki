@@ -9,8 +9,7 @@ _Integer batchId_
 _String resourceId_
 - Currently the resourceId is unknown as to its use and what it is an ID for (3/18/2018)
 
-_String trainingName_ (Caliber)
-_String name_ (Minerva)
+_String trainingName_ (Caliber) _String name_ (Minerva)
 - The "trainingName" and "name" fields are two fields that were not properly consolidated from Minerva and Caliber Batch Services. Currently both inherit there value from conversion of the SimpleBatch's training_name field. It is not 
 verified that these two fields are treated the same by Janus atm and should be more further confirmed before merging. 
 
@@ -20,8 +19,7 @@ _Trainer trainer_
 _Trainer coTrainer_
 - A trainer object that represents an optional co-trainer for this batch
 
-_SkillType skillType_(Caliber)                                             
-_List<Integer> skills_(Minerva)
+_SkillType skillType_(Caliber) _List<Integer> skills_(Minerva)
 - The "skillType" and "skills" fields both represent skills that the batch are related are associated with. SkillType is an enum that has its origin the Skill service. These two fields should be consolidated if possible and properly consolidated with Skill service if possible.
 
 _TrainingType trainingType_
