@@ -1,6 +1,6 @@
 This page will briefly go through the beans unique to Batch by describing there fields and potentially what still needs to be properly consolidated.
 
-###Batch
+### Batch
 
 Integer batchId;
 - The batchId field is the unique key used for storing batch objects within a database 
