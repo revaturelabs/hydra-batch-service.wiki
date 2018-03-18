@@ -1,4 +1,4 @@
-This page will briefly go through the beans unique to Batch by describing there fields and potentially what still needs to be properly consolidated.
+This page will briefly go through the beans unique to Batch by describing there fields and potentially what still needs to be properly consolidated. Fields that should be consolidated will the fields together and which application they are originally from. The beans were originally based on Caliber's variation of the object and later merged fields from Minerva.
 
 ### Batch
 This is the batch object that is returned by HTTP calls and contains objects instead of references from other services
@@ -25,22 +25,42 @@ _SkillType skillType_(Caliber) _List<Integer> skills_(Minerva)
 _TrainingType trainingType_
 - An enum type that represents what type of training the batch is receiving such as Revature, University, etc. Origin is in Skill service. 
 
+_Integer curriculum_
+- A field inherited from Minerva's batch service. Current usage is unknown and believed to be similar to the "skillType" and "skill" fields.
+
 _String location_ (Caliber)
-_private BatchLocation batchLocation_ (Assignforce)
+_BatchLocation batchLocation_ (Assignforce)
 - These fields are used to hold the location information about a batch. The location field is a string while BatchLocation is seperate object holding the location information split into more fields. These two fields need further consolidating.
 
-_private Address address_
+_Address address_
 - Address Object holding information about the batch's address. Address shares much of the same information as location and should also be consolidated with location and BatchLocation if possible
 
 _Short goodGradeThreshold_
-_Short borderlineGradeThreshold_
+- A value representing the minimum grade for a batch to be considered "green"
 
-	private Set<Trainee> trainees;
-	private Integer weeks;
-	private Integer gradedWeeks;
-	private Date startDate;
-	private Date endDate;
-	private Integer curriculum;
-	private Integer focus; 
-	private BatchStatusLookup batchStatus;
-	private Set<Note> notes;
+_Short borderlineGradeThreshold_
+- A value representing the minimum grade for a batch to be considered "yellow" This value should be strictly less than goodGradeThreshold
+
+_Set<Trainee> trainees_
+- Holds a set of trainees associated with the batch
+
+_Integer weeks_
+- A value representing the total number of weeks a batch will be in training
+
+_Integer gradedWeeks_
+- A value representing the total number of weeks a batch will be graded
+
+_Date startDate_
+- The start date of the batch's training. A consolidated field from Minerva's startDate which was originally a timestamp type
+
+_Date endDate_
+- The end date of the batch's training. A consolidated field from Minerva's endDate which was originally a timestamp type
+
+_Integer focus_
+- A field inherited from Minerva's Batch. Current usage is unknown.
+
+_BatchStatusLookup batchStatus_
+- A field inherited from Minerva's Batch. The object is used to store the status of the batch
+
+_Set<Note> notes_
+- A set of note objects representing comments by trainers/QC on the entire batch.
