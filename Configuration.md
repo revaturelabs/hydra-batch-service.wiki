@@ -1,0 +1,1 @@
+All of Hydra's services use a centralized configuration service to hold all of the services configuration files. This is done by using Spring Cloud and told where the configuration service is through the bootstrap.yml file
