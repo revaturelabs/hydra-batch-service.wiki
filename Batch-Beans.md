@@ -64,3 +64,7 @@ _BatchStatusLookup batchStatus_
 
 _Set<Note> notes_
 - A set of note objects representing comments by trainers/QC on the entire batch.
+
+
+
+### SimpleBatch
