@@ -1,1 +1,3 @@
 All of Hydra's services use a centralized configuration service to hold all of the services configuration files. The service is told where the configuration service is located at in the bootstrap.yml
+
+To run the Batch Service, ensure that both a configuration and discovery service are running. The application.properties file in the configuration service will hold the location of where it is expecting to find a discovery service so ensure this is properly set. 
