@@ -14,11 +14,16 @@ _String name;_ (Minerva)
 - The "trainingName" and "name" fields are two fields that were not properly consolidated from Minerva and Caliber Batch Services. Currently both inherit there value from conversion of the SimpleBatch's training_name field. It is not 
 verified that these two fields are treated the same by Janus atm and should be more further confirmed before merging. 
 
-	private Trainer trainer;
-	private Trainer coTrainer;
-	//TODO consolidate skillType and skills
-	private SkillType skillType;                                             
-	private List<Integer> skills;
+Trainer trainer;
+- A trainer object that represents the primary trainer for this batch
+
+Trainer coTrainer;
+- A trainer object that represents an optional co-trainer for this batch
+
+_SkillType skillType_(Caliber);                                             
+_List<Integer> skills_(Minerva);
+- The "skillType" and "skills" fields both represent skills that the batch are related are associated with. These two fields should be consolidated if possible and properly updated on Janus.
+
 	private TrainingType trainingType;
 	//TODO consolidate location and batchLocation
 	private String location;
